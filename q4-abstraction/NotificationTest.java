@@ -5,7 +5,7 @@ public class NotificationTest {
     public static void main(String[] args) {
         NotificationService service = new NotificationService();
 
-        String longSms = "A".repeat(200);
+        
         service.add(new SmsNotification("0247591036", "Exam timetable is out."));
         service.add(new SmsNotification("0554150665", "Welcome to the University of Ghana, where excellence meets opportunity! We are delighted to have you join our community of learning, growth, and innovation. Get ready to learn, explore, make memories, and shape your future. Akwaaba! 🇬🇭🎓"));
         service.add(new EmailNotification("makanyele@ug.edu.gh", "Welcome to DCIT 201!"));
